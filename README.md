@@ -7,9 +7,6 @@
 Website responsif untuk kompetisi **Horizon 2026, Web Development (Crack the Egg)**.
 Sub-tema: **Minimnya Akses Pendidikan Inklusif bagi Anak Berkebutuhan Khusus** dan **Platform Pembelajaran Digital Interaktif melalui Visualisasi dan Simulasi**. Mendukung **SDG 4 (Quality Education)**.
 
-- Website: `ISI_LINK_HOSTING_DI_SINI`
-- Repositori: https://github.com/aldyakbar492-cmyk/karyabicara_sintaxsetara
-
 ---
 
 ## Latar Belakang
