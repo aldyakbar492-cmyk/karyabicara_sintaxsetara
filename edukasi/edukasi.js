@@ -349,6 +349,7 @@ const cekTinitus = $("demo-tinitus");
 const teksSuara = $("demo-suara-teks");
 const tombolPutar = $("btn-putar-suara");
 const tombolAcak = $("btn-acak-suara");
+const tombolHenti = $("btn-henti-suara");
 const statusSuara = $("suara-status");
 
 const bisaBicara = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
@@ -420,6 +421,7 @@ function hentikanSuara() {
     dengungPendengaran.berhenti();
     tombolPutar.disabled = false;
     tombolPutar.textContent = "▶ Putar suara";
+    tombolHenti.disabled = true;
 }
 
 async function putarSuara() {
@@ -433,6 +435,7 @@ async function putarSuara() {
 
     tombolPutar.disabled = true;
     tombolPutar.textContent = "Memutar…";
+    tombolHenti.disabled = false;
 
     statusSuara.textContent = pilihSuaraIndonesia()
         ? ""
@@ -493,6 +496,11 @@ tombolAcak.addEventListener("click", () => {
 });
 
 tombolPutar.addEventListener("click", putarSuara);
+
+tombolHenti.addEventListener("click", () => {
+    hentikanSuara();
+    statusSuara.textContent = "Suara dihentikan.";
+});
 
 if (bisaBicara) window.speechSynthesis.getVoices(); // sebagian browser memuat suara tertunda
 

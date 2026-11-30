@@ -723,3 +723,8 @@
     flex: 1 1 100%;
     font-weight: 700;
 }
+/* Tombol simulasi yang sedang nonaktif (mis. Berhenti saat suara belum diputar) */
+.edu-demo-tombol .btn:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}

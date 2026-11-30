@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="KaryaBicara adalah ruang apresiasi digital untuk karya dan kreativitas anak berkebutuhan khusus.">
+    <meta name="description" content="KaryaBicara adalah ruang apresiasi karya anak berkebutuhan khusus (ABK) dan wadah belajar untuk memahami mereka.">
     <title>KaryaBicara — Ruang Apresiasi Karya Anak</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -84,9 +84,9 @@
                     <span>Setiap Kreativitas Layak Dihargai.</span>
                 </h1>
                 <p>
-                    KaryaBicara adalah ruang digital untuk menampilkan karya
-                    dan kreativitas anak berkebutuhan khusus. Mari mengenal
-                    cerita di balik setiap karya dan memberikan apresiasi positif.
+                    KaryaBicara adalah ruang apresiasi karya anak berkebutuhan khusus (ABK)
+                    dan wadah belajar untuk memahami mereka. Setiap karya punya cerita, dan
+                    setiap anak berhak mendapat kesempatan, ruang, dan apresiasi yang setara.
                 </p>
                 <div class="hero-actions">
                     <a href="#galeri" class="btn btn-primary">Jelajahi Karya →</a>
@@ -209,11 +209,13 @@
 
                 <label for="unggah-abk">Profil Anak *</label>
                 <select id="unggah-abk" required>
-                    <option value="Teman Netra">Teman Netra</option>
-                    <option value="Teman Tuli">Teman Tuli</option>
+                    <option value="Tunanetra">Tunanetra</option>
+                    <option value="Tunarungu">Tunarungu</option>
+                    <option value="Tunadaksa">Tunadaksa</option>
                     <option value="Spektrum Autisme">Spektrum Autisme</option>
                     <option value="Down Syndrome">Down Syndrome</option>
                     <option value="Disleksia">Disleksia</option>
+                    <option value="Buta Warna">Buta Warna</option>
                     <option value="Lainnya">Lainnya</option>
                 </select>
 
@@ -283,6 +285,12 @@
                     <button type="button" class="btn btn-secondary" onclick="tutupModalAdmin()">Batal</button>
                     <button id="btn-masuk-admin" type="submit" class="btn btn-primary">Masuk</button>
                 </div>
+
+                <p class="form-notice" style="margin-top:14px">
+                    Untuk juri: email dan kata sandi akun demo ada di
+                    <a href="https://github.com/aldyakbar492-cmyk/karyabicara_sintaxsetara#akses-demo-untuk-juri-dashboard-admin" target="_blank" rel="noopener"><strong>README.md</strong></a>
+                    (bagian "Akses Demo untuk Juri").
+                </p>
             </form>
         </div>
     </div>
