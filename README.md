@@ -96,6 +96,10 @@ Berikut beberapa tokoh nyata yang hidup dengan disabilitas, tetapi berkarya dan 
 ├── script.js            # Logika galeri, form pengajuan, aksesibilitas
 ├── styles.css           # Gaya utama
 ├── firebase-config.js   # Konfigurasi Firebase dan Cloudinary
+├── tentang/             # Halaman Tentang Kami (isinya berdasarkan README ini)
+│   ├── tentang.html
+│   ├── tentang.css
+│   └── tentang.js
 ├── edukasi/             # Halaman edukasi dan simulasi
 │   ├── edukasi.html
 │   ├── edukasi.css

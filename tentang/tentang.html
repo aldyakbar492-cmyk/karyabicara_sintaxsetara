@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tentang KaryaBicara: ruang apresiasi karya anak berkebutuhan khusus (ABK) dan wadah belajar untuk memahami mereka.">
+    <title>Tentang Kami | KaryaBicara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="tentang.css">
+</head>
+<body>
+
+<!-- AKSESIBILITAS -->
+<div class="accessibility-bar">
+    <div class="container accessibility-inner">
+        <strong>⚙ Bantuan Aksesibilitas</strong>
+
+        <div class="accessibility-actions">
+            <button id="btn-toggle-dyslexic" onclick="toggleAksesibilitas('dyslexic')">
+                Font Disleksia: <span id="status-dyslexic">Mati</span>
+            </button>
+
+            <button id="btn-toggle-textsize" onclick="toggleAksesibilitas('largeText')">
+                Teks Besar: <span id="status-textsize">Normal</span>
+            </button>
+
+            <button id="btn-toggle-brightness" onclick="toggleAksesibilitas('brightness')">
+                Kecerahan: <span id="status-brightness">Normal</span>
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="container nav-inner">
+        <a href="../index.html#beranda" class="brand">
+            <div class="brand-icon">✿</div>
+            <div>
+                <h2>Karya<span>Bicara</span></h2>
+                <small>Ruang Apresiasi Karya Anak</small>
+            </div>
+        </a>
+
+        <nav class="desktop-nav">
+            <a href="../index.html#beranda">Beranda</a>
+            <a href="../index.html#galeri">Galeri Karya</a>
+            <a href="../edukasi/edukasi.html">Edukasi</a>
+            <a href="tentang.html" aria-current="page">Tentang Kami</a>
+            <a href="../admin/admin.html" target="_blank" rel="noopener">🔒 Admin</a>
+            <a class="btn btn-primary" href="../index.html#galeri">Lihat Karya</a>
+        </nav>
+
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Buka menu">
+            <span id="icon-menu">☰</span>
+            <span id="icon-close" class="hidden">✕</span>
+        </button>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu hidden">
+        <a class="mobile-link" href="../index.html#beranda">Beranda</a>
+        <a class="mobile-link" href="../index.html#galeri">Galeri Karya</a>
+        <a class="mobile-link" href="../edukasi/edukasi.html">Edukasi</a>
+        <a class="mobile-link" href="tentang.html">Tentang Kami</a>
+        <a class="mobile-link" href="../admin/admin.html" target="_blank" rel="noopener">🔒 Admin</a>
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="tt-hero">
+        <div class="container">
+            <span class="eyebrow">✦ Tentang Kami</span>
+            <h1>
+                Kenalan dengan
+                <span>KaryaBicara.</span>
+            </h1>
+            <p>
+                Di sini kamu bisa melihat karya anak-anak berkebutuhan khusus, mengenal cerita di balik
+                karya mereka, dan belajar memahami teman-teman yang mungkin berbeda dari kita.
+            </p>
+            <p class="tt-tagline">Setiap karya layak dilihat. Setiap kreativitas layak dihargai.</p>
+        </div>
+    </section>
+
+    <!-- LATAR BELAKANG MASALAH -->
+    <section class="tt-section">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-label">LATAR BELAKANG MASALAH</span>
+                <h2>Mengapa Website Ini Dibuat?</h2>
+                <p>Ada tiga masalah yang ingin kami jawab.</p>
+            </div>
+
+            <div class="tt-grid tt-grid-3">
+                <article class="tt-card">
+                    <span class="tt-num">1</span>
+                    <h3>Dinilai dari keterbatasan</h3>
+                    <p>Anak berkebutuhan khusus (ABK) sering dilihat dari apa yang tidak bisa mereka lakukan, bukan dari karya yang mampu mereka buat. Ruang untuk menampilkan bakat mereka masih sedikit.</p>
+                </article>
+                <article class="tt-card">
+                    <span class="tt-num">2</span>
+                    <h3>Ejekan dan perundungan</h3>
+                    <p>Banyak ABK menerima ejekan dan label yang merendahkan, bahkan perundungan (<em>bullying</em>). Rasa percaya diri dan semangat belajar mereka ikut turun.</p>
+                </article>
+                <article class="tt-card">
+                    <span class="tt-num">3</span>
+                    <h3>Kurang saling memahami</h3>
+                    <p>Teman, guru, dan keluarga sering belum paham hambatan yang mereka alami sehari-hari, sehingga lingkungan belajar belum ramah untuk semua.</p>
+                </article>
+            </div>
+
+            <p class="tt-sambung">
+                Padahal mereka tidak butuh dikasihani. Mereka butuh <strong>kesempatan, ruang, dan apresiasi</strong>
+                yang setara. Karena itulah KaryaBicara dibuat.
+            </p>
+        </div>
+    </section>
+
+    <!-- TUJUAN DAN ARAH -->
+    <section class="tt-section tt-soft">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-label">TUJUAN</span>
+                <h2>Website Ini Untuk Apa, dan Mau ke Mana?</h2>
+                <p>Setiap bagian website punya tujuan yang jelas.</p>
+            </div>
+
+            <div class="tt-grid tt-grid-4">
+                <article class="tt-card">
+                    <span class="tt-num">1</span>
+                    <h3>Memberi tempat bagi karya</h3>
+                    <p>ABK punya ruang untuk menampilkan bakatnya, dengan pendampingan orang tua atau guru.</p>
+                </article>
+                <article class="tt-card">
+                    <span class="tt-num">2</span>
+                    <h3>Menghargai setiap karya</h3>
+                    <p>Setiap karya punya cerita dan layak mendapat apresiasi.</p>
+                </article>
+                <article class="tt-card">
+                    <span class="tt-num">3</span>
+                    <h3>Menumbuhkan empati</h3>
+                    <p>Lewat simulasi dan penjelasan, pengunjung bisa membayangkan hambatan yang dialami teman-teman ABK.</p>
+                </article>
+                <article class="tt-card">
+                    <span class="tt-num">4</span>
+                    <h3>Mendorong pendidikan inklusif</h3>
+                    <p>Mengajarkan cara bersikap dan kata yang tepat, agar semua anak merasa diterima belajar bersama.</p>
+                </article>
+            </div>
+
+            <h3 class="tt-arah-judul">Arah yang Kami Tuju</h3>
+            <div class="tt-arah">
+                <div class="tt-arah-langkah">
+                    <strong>Karya terlihat</strong>
+                    <span>Anak-anak punya tempat untuk dikenal lewat karyanya.</span>
+                </div>
+                <span class="tt-panah" aria-hidden="true">→</span>
+                <div class="tt-arah-langkah">
+                    <strong>Saling memahami</strong>
+                    <span>Pengunjung belajar dan tumbuh rasa empatinya.</span>
+                </div>
+                <span class="tt-panah" aria-hidden="true">→</span>
+                <div class="tt-arah-langkah">
+                    <strong>Lingkungan yang ramah</strong>
+                    <span>Sekolah dan pergaulan yang menerima semua anak.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ISI WEBSITE -->
+    <section class="tt-section">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-label">ISI WEBSITE</span>
+                <h2>Apa yang Bisa Kamu Lakukan di Sini?</h2>
+                <p>Enam bagian yang ada di KaryaBicara.</p>
+            </div>
+
+            <div class="tt-grid tt-grid-3">
+                <article class="tt-card">
+                    <h3>1. Lihat Galeri Karya</h3>
+                    <p>Jelajahi lukisan, kerajinan tangan, karya digital, serta puisi dan cerita. Pilih jenis karya atau cari lewat kolom pencarian, lalu klik karya untuk membaca ceritanya.</p>
+                    <a class="tt-tautan" href="../index.html#galeri">Buka Galeri Karya →</a>
+                </article>
+                <article class="tt-card">
+                    <h3>2. Ajukan Karya</h3>
+                    <p>Orang tua atau guru pendamping bisa mengirim karya anak lewat formulir, dengan izin wali. Nama anak boleh memakai nama samaran.</p>
+                    <a class="tt-tautan" href="../index.html#galeri">Buka halaman utama →</a>
+                </article>
+                <article class="tt-card">
+                    <h3>3. Beri Pesan Apresiasi</h3>
+                    <p>Tulis pesan yang baik untuk menyemangati si pembuat karya. Pesan akan muncul di bawah karya yang kamu pilih.</p>
+                </article>
+                <article class="tt-card">
+                    <h3>4. Belajar di Edukasi</h3>
+                    <p>Kenali tujuh kondisi: Tunanetra, Tunarungu, Tunadaksa, Spektrum Autisme, Down Syndrome, Disleksia, dan Buta Warna. Setiap kondisi punya simulasi singkat yang bisa dicoba, juga panduan cara bersikap dan kata yang tepat.</p>
+                    <a class="tt-tautan" href="../edukasi/edukasi.html">Buka Edukasi →</a>
+                </article>
+                <article class="tt-card">
+                    <h3>5. Atur Tampilan</h3>
+                    <p>Di bagian atas setiap halaman ada Bantuan Aksesibilitas: huruf ramah disleksia, teks lebih besar, dan kecerahan layar.</p>
+                </article>
+                <article class="tt-card">
+                    <h3>6. Diperiksa Admin</h3>
+                    <p>Setiap karya diperiksa admin lebih dulu sebelum tampil di galeri, supaya tetap aman dan pantas dilihat.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOMBA -->
+    <section class="tt-section tt-soft">
+        <div class="container tt-narrow">
+            <span class="section-label">TENTANG LOMBA</span>
+            <h2>Dibuat untuk Horizon 2026</h2>
+            <p>
+                KaryaBicara dibuat untuk lomba <strong>Web Development Horizon 2026 (Crack the Egg)</strong>.
+                Lomba ini mengajak peserta menemukan masalah yang tersembunyi di masyarakat, terutama di bidang
+                pendidikan, lalu menjawabnya lewat website. Tujuannya sejalan dengan <strong>SDG 4 (Quality
+                Education)</strong>: pendidikan yang berkualitas dan bisa dinikmati semua orang.
+            </p>
+        </div>
+    </section>
+
+    <!-- APLIKASI -->
+    <section class="tt-section">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-label">YANG KAMI PAKAI</span>
+                <h2>Aplikasi di Balik Website Ini</h2>
+                <p>Cukup tiga hal penting.</p>
+            </div>
+
+            <div class="tt-grid tt-grid-3">
+                <article class="tt-card">
+                    <h3>Firebase</h3>
+                    <p>Tempat menyimpan karya dan pesan apresiasi, serta untuk masuk (login) sebagai admin.</p>
+                </article>
+                <article class="tt-card">
+                    <h3>Cloudinary</h3>
+                    <p>Tempat menyimpan foto dan video karya.</p>
+                </article>
+                <article class="tt-card">
+                    <h3>HTML, CSS, dan JavaScript</h3>
+                    <p>Bahan untuk membuat tampilan dan fitur website, tanpa template instan.</p>
+                </article>
+            </div>
+
+            <p class="tt-catatan">
+                Pembuatan website ini dibantu kecerdasan buatan (AI). Seluruh keputusan, pengujian, dan
+                tanggung jawab tetap ada pada tim.
+            </p>
+        </div>
+    </section>
+
+    <!-- TIM -->
+    <section class="tt-section tt-soft">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-label">TIM</span>
+                <h2>Dibuat oleh</h2>
+            </div>
+
+            <div class="tt-tim">
+                <div class="tt-anggota">
+                    <span class="tt-avatar" aria-hidden="true">A</span>
+                    <strong>Aldy Muhammad Akbar</strong>
+                </div>
+                <div class="tt-anggota">
+                    <span class="tt-avatar" aria-hidden="true">M</span>
+                    <strong>Muhammad Ihsan Kamil</strong>
+                </div>
+            </div>
+
+            <p class="tt-penutup">Bukan untuk dikasihani, tetapi untuk dihargai.</p>
+
+            <p class="tt-readme">
+                Latar belakang lengkap, tokoh inspiratif, tujuan, dan penjelasan teknis ada di
+                <a href="https://github.com/aldyakbar492-cmyk/karyabicara_sintaxsetara#readme" target="_blank" rel="noopener"><strong>README.md</strong></a>.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-inner">
+        <div>
+            <h2>Karya<span>Bicara</span></h2>
+            <p>Ruang apresiasi digital untuk karya dan kreativitas anak.</p>
+        </div>
+        <small>© 2026 KaryaBicara. Dibangun dengan semangat inklusivitas.</small>
+    </div>
+</footer>
+
+<script src="tentang.js"></script>
+</body>
+</html>
